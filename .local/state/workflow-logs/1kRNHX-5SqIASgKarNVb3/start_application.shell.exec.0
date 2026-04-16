@@ -1,0 +1,143 @@
+Starting Chain-IQ backend (PHP + SQLite)...
+PHP backend started (PID: 3395)
+Starting Chain-IQ frontend (React)...
+[Thu Apr 16 12:47:52 2026] PHP 8.2.29 Development Server (http://127.0.0.1:8000) started
+
+> chain-iq-frontend@0.1.0 start
+> cross-env PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:3425) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3425) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45850 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45850 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45866 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45870 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45866 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45886 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45870 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45900 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45886 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45900 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45912 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45920 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45912 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45928 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45920 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45938 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45928 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45940 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45938 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45940 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45952 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45952 Closing
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45964 Accepted
+[Thu Apr 16 12:48:01 2026] 127.0.0.1:45964 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57184 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57184 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57188 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57194 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57188 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57208 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57194 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57210 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57208 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57214 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57210 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57224 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57214 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57224 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57232 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57246 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57232 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57246 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57258 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57274 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57284 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57258 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57292 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57274 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57284 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57294 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57292 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57294 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57298 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57306 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57298 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57306 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57312 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57312 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57314 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57320 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57314 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57320 Closing
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57332 Accepted
+[Thu Apr 16 12:48:18 2026] 127.0.0.1:57332 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60736 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60736 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60742 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60742 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60748 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60756 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60748 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:60756 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48098 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48098 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48114 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48114 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48116 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48116 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48126 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48126 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48130 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48130 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48138 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48138 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48154 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48154 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48164 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48164 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48170 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48180 Accepted
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48170 Closing
+[Thu Apr 16 12:49:16 2026] 127.0.0.1:48180 Closing
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48192 Accepted
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48206 Accepted
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48192 Closing
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48210 Accepted
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48206 Closing
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48224 Accepted
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48210 Closing
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48224 Closing
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48240 Accepted
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48240 Closing
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48252 Accepted
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48252 Closing
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48260 Accepted
+[Thu Apr 16 12:49:17 2026] 127.0.0.1:48260 Closing
